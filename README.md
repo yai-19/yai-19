@@ -91,11 +91,6 @@ Explora mis repositorios fijados para conocer algunos de mis proyectos académic
 
 <div align="center">
 
-##  ESTADÍSTICAS DE GITHUB
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yai-19&show_icons=true&hide_border=true&bg_color=F8F5FC&title_color=9878B9&icon_color=B69AD9&text_color=5B5265&rank_icon=github" />
-
-<br/><br/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yai-19&layout=compact&hide_border=true&bg_color=F8F5FC&title_color=9878B9&text_color=5B5265" />
 
@@ -118,6 +113,5 @@ Explora mis repositorios fijados para conocer algunos de mis proyectos académic
 
 <img src="https://img.shields.io/badge/Gracias_por_visitar_mi_perfil-9878B9?style=flat-square" />
 
-### ✨ Construyendo mi camino en el mundo del desarrollo de software.
 
 </div>
