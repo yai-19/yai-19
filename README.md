@@ -1,101 +1,123 @@
+ <div align="center">
 
+#  YAILYN SANTANA
 
-# ¡Hola! Soy Yailyn Santana 
+### Software Developer | Full Stack
 
-### Desarrolladora de Software | Full Stack
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1000&color=B69AD9&center=true&vCenter=true&width=500&lines=Desarrollo+de+Software;Backend+%26+Frontend;Siempre+aprendiendo+algo+nuevo" alt="Texto animado" />
 
-Estudiante de Desarrollo de Software, interesada en la creación de aplicaciones web, desarrollo backend y construcción de soluciones tecnológicas.
+<p>
+  <img src="https://img.shields.io/badge/ITLA-Desarrollo_de_Software-9878B9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Full_Stack-Developer-C5A6E8?style=for-the-badge" />
+</p>
 
-Me gusta aprender nuevas tecnologías, resolver problemas y desarrollar proyectos que me permitan seguir creciendo como profesional.
-
----
-
-## Sobre mí
-
-- 🎓 Estudiante de Desarrollo de Software en ITLA.
-- 💻 Interesada en el desarrollo Full Stack.
-- ⚙️ Experiencia académica desarrollando aplicaciones y APIs.
-- 📚 En constante aprendizaje y mejora de mis habilidades.
-- 🚀 Enfocada en construir soluciones funcionales y mantenibles.
+</div>
 
 ---
 
-## Tecnologías y herramientas
+<div align="center">
 
-### Lenguajes de programación
+## SOBRE MÍ
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+</div>
 
-### Desarrollo web y frameworks
+<p align="center">
+Soy estudiante de Desarrollo de Software, interesada en la creación de aplicaciones web, el desarrollo backend y frontend, y la construcción de soluciones tecnológicas.
+<br/><br/>
+Me gusta aprender nuevas tecnologías, enfrentar desafíos y desarrollar proyectos que me permitan fortalecer mis habilidades y crecer profesionalmente.
+</p>
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+<div align="center">
 
-### Bases de datos
+##  TECNOLOGÍAS Y HERRAMIENTAS
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+###  Lenguajes de programación 
 
-### Herramientas
+<img src="https://skillicons.dev/icons?i=cs,js,python&theme=light" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+###  Desarrollo web y frameworks 
 
----
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,html,css,bootstrap&theme=light" />
 
-## Actualmente aprendiendo
+###  Bases de datos 
 
-- TypeScript
-- Desarrollo Full Stack
-- Buenas prácticas de desarrollo y arquitectura de software
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite&theme=light" />
 
----
+###  Herramientas de desarrollo 
 
-## Mis proyectos
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode&theme=light" />
 
-Puedes explorar mis proyectos en los repositorios fijados de mi perfil. Allí encontrarás prácticas académicas, aplicaciones web, APIs y proyectos de desarrollo de software.
+<br/>
+
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+
+</div>
 
 ---
 
-## Estadísticas de GitHub
+<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yai-19&show_icons=true&theme=transparent&hide_border=true&title_color=9B7EBD&icon_color=9B7EBD&text_color=808080)
+## ACTUALMENTE APRENDIENDO
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yai-19&layout=compact&theme=transparent&hide_border=true&title_color=9B7EBD&text_color=808080)
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Full_Stack_Development-9878B9?style=flat-square" />
+
+<p>
+Siempre buscando aprender, experimentar y mejorar mis habilidades como desarrolladora.
+</p>
+
+</div>
 
 ---
 
-## Conectemos
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-yai--19-181717?style=flat-square&logo=github)](https://github.com/yai-19)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yailyn_Santana-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yailynsantana/)
+## PROYECTOS DESTACADOS
+
+<p>
+Explora mis repositorios fijados para conocer algunos de mis proyectos académicos y personales, incluyendo aplicaciones web, APIs y proyectos de desarrollo de software.
+</p>
+
+<a href="https://github.com/yai-19?tab=repositories">
+  <img src="https://img.shields.io/badge/Explorar_mis_repositorios-9878B9?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-*Gracias por visitar mi perfil.*
+<div align="center">
 
-<!--
-**yai-19/yai-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  ESTADÍSTICAS DE GITHUB
 
-Here are some ideas to get you started:
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yai-19&show_icons=true&hide_border=true&bg_color=F8F5FC&title_color=9878B9&icon_color=B69AD9&text_color=5B5265&rank_icon=github" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/><br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yai-19&layout=compact&hide_border=true&bg_color=F8F5FC&title_color=9878B9&text_color=5B5265" />
+
+</div>
+
+---
+
+<div align="center">
+
+##  CONECTEMOS
+
+<a href="https://github.com/yai-19">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/yailynsantana/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Gracias_por_visitar_mi_perfil-9878B9?style=flat-square" />
+
+### ✨ Construyendo mi camino en el mundo del desarrollo de software.
+
+</div>
